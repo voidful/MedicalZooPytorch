@@ -12,6 +12,8 @@
 
 We strongly believe in open and **reproducible deep learning research**. Our goal is to implement an open-source **medical image segmentation library of state of the art 3D deep neural networks in PyTorch**. We also implemented a bunch of data loaders of the most common medical image datasets.  This project started as an [MSc Thesis](https://nemertes.lis.upatras.gr/jspui/handle/10889/12754 "MSc thesis link") and is currently **under further development.** Although this work was initially focused on **3D multi-modal brain MRI segmentation** we are slowly adding more architectures and data-loaders.  
 
+For a software check, start with the [quickstart notebook](Quickstart_MedicalZoo.ipynb) and a synthetic volume. Track the batch, channel and spatial axes through one forward pass, then verify that the output matches the expected class and volume dimensions. [Examples](examples) · [Installation](installation) · [Tests](tests)
+
 #### Top priorities 21-07
 [Update] 21-07 We have just received a brand new GPU. The project developedment was postponed due to lack of computational resources. We will be back with more updates. Please Watch our Github repository for releases to be notified. We are always looking for passionate open-source contributos. Full credits will be given.
 
